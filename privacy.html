@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusSplit AI — 개인정보 처리방침 / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="nav-brand" href="./">
+        <img src="assets/favicon.png" alt="FocusSplit AI" />
+        FocusSplit <span>AI</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="./">← Home</a>
+      </div>
+    </nav>
+
+    <div class="guide-card" style="margin-bottom:20px;">
+      <h1 style="margin-bottom:12px;">개인정보 처리방침 (한국어)</h1>
+      <p style="margin-bottom:12px;">
+        <strong>FocusSplit AI</strong> (숲 · 치지직 · 유튜브 · 트위치 · 킥) 크롬 확장 프로그램은 사용자의 개인정보를 수집하거나 외부 서버로 전송하지 않습니다.
+      </p>
+      <ul style="padding-left:20px; color:var(--secondary); display:flex; flex-direction:column; gap:8px;">
+        <li><strong>외부 전송 데이터 없음</strong>: 계정 정보, 채팅 내용, 영상 프레임, IP 주소 등 어떠한 사용자 데이터도 외부 서버로 전송·수집·공유하지 않습니다.</li>
+        <li><strong>100% 로컬 AI 처리</strong>: 인물·얼굴·동작 감지에 사용되는 모든 ONNX 모델 추론은 사용자 브라우저(WebGPU/WASM) 내부에서만 실행됩니다.</li>
+        <li><strong>로컬 설정 저장 (<code>chrome.storage.local</code>)</strong>: 추적 속도, 데드존, 2분할 비율, 채팅 투명도, 사용자 지정 프리셋(<code>sfmCustomPreset</code>), 선택적 채널별 구도 기억(<code>sfmChannelProfiles</code>: 최근 최대 40개 채널 식별자 및 <code>splitMode</code>·<code>splitRatio</code>·<code>splitSwap</code>·<code>splitGameZoom</code>·<code>splitCamZoomScale</code>·<code>updatedAt</code>)만 사용자 브라우저 내부에 저장되며, 설정 페이지에서 언제든 초기화할 수 있습니다.</li>
+        <li><strong>공식 가이드 웹사이트</strong>: 향후 공식 웹페이지에 Google AdSense 등 광고가 게시되는 경우 해당 웹사이트 방문 시 제3자 쿠키가 사용될 수 있으나, 크롬 확장 프로그램 내부 기능과는 완전히 분리되어 동작합니다.</li>
+      </ul>
+    </div>
+
+    <div class="guide-card">
+      <h2 style="margin-bottom:12px;">Privacy Policy (English)</h2>
+      <p style="margin-bottom:12px;">
+        The <strong>FocusSplit AI</strong> Chrome extension (SOOP · CHZZK · YouTube · Twitch · Kick) does not collect, sell, or transmit any personal or browsing data to external servers.
+      </p>
+      <ul style="padding-left:20px; color:var(--secondary); display:flex; flex-direction:column; gap:8px;">
+        <li><strong>Zero External Data Collection</strong>: Video frames, chat messages, personal information, and browsing history never leave your browser.</li>
+        <li><strong>100% Local AI Inference</strong>: All ONNX models run strictly inside your browser via WebGPU/WASM.</li>
+        <li><strong>Local Settings Only</strong>: User preferences, custom presets (<code>sfmCustomPreset</code>), and optional per-channel framing presets (<code>sfmChannelProfiles</code>: up to 40 channel identifiers storing <code>splitMode</code>, <code>splitRatio</code>, <code>splitSwap</code>, <code>splitGameZoom</code>, <code>splitCamZoomScale</code>, and <code>updatedAt</code>, clearable anytime in Options) are stored exclusively in <code>chrome.storage.local</code> and never transmitted externally.</li>
+        <li><strong>Public Guide Website</strong>: External links (Official Guide, Ko-fi) open only when clicked. If Google AdSense is enabled on the standalone public website in the future, standard web cookies may apply solely on that web domain and remain completely separate from the extension package.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

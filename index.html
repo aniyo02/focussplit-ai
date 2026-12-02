@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusSplit AI — 방송 AI 세로모드 · 2분할 공식 가이드</title>
+  <meta name="description" content="숲, 치지직, 유튜브, 트위치, 킥 방송을 100% 로컬 AI로 9:16 세로 집중 및 게임+캠 2분할 모드로 시청하는 크롬 확장 프로그램 공식 가이드." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <!--
+    Google AdSense Ready Slot (외부 공개 웹사이트 전용)
+    배포 도메인 승인 후 ca-pub-XXXXXXXXXXXXXXXX 를 입력해 활성화하세요:
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="nav-brand" href="./">
+        <img src="assets/favicon.png" alt="FocusSplit AI" />
+        FocusSplit <span>AI</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="#features" data-ko="핵심 기능" data-en="Features">핵심 기능</a>
+        <a class="nav-link" href="#guide" data-ko="사용 가이드" data-en="Visual Guide">사용 가이드</a>
+        <a class="nav-link" href="#setup" data-ko="세팅 팁" data-en="Setup Tips">세팅 팁</a>
+        <a class="nav-link" href="privacy.html" data-ko="개인정보 보호" data-en="Privacy">개인정보 보호</a>
+        <button type="button" class="lang-btn" id="btnLangToggle">EN / 한국어</button>
+      </div>
+    </nav>
+
+    <img class="hero-img" src="assets/hero-banner.png" alt="FocusSplit AI 9:16 Vertical & 2-Split Guide Banner" />
+
+    <div class="cta-bar">
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ggfohlkdhdhdomaamcclhjildpoeidgm" target="_blank" rel="noopener noreferrer" data-ko="Chrome 웹 스토어에서 설치" data-en="Install on Chrome Web Store">Chrome 웹 스토어에서 설치</a>
+      <a class="btn btn-kofi" href="#guide" data-ko="기능 · 사용법 보기" data-en="Explore Visual Guide">기능 · 사용법 보기</a>
+      <a class="btn btn-kofi" href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer" data-ko="개발자 커피 후원 (Ko-fi)" data-en="Support on Ko-fi">개발자 커피 후원 (Ko-fi)</a>
+    </div>
+
+    <!-- Google AdSense Top Display Slot (배포 도메인 승인 후 삽입) -->
+
+    <section id="features">
+      <h2 class="section-title" data-ko="왜 FocusSplit AI 인가요?" data-en="Why FocusSplit AI?">왜 FocusSplit AI 인가요?</h2>
+      <p class="section-sub" data-ko="숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다." data-en="Works seamlessly across SOOP, CHZZK, YouTube, Twitch & Kick using 100% in-browser local WebGPU/WASM AI.">숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다.</p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3 data-ko="9:16 AI 인물 자동 포커스" data-en="9:16 AI Subject Focus">9:16 AI 인물 자동 포커스</h3>
+          <p data-ko="듀얼 얼굴 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다." data-en="Dual ONNX face detection and anti-wobble smoothing keep your streamer centered smoothly.">듀얼 얼굴 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-ko="게임 + 코너 캠 자동 2분할" data-en="Auto Game + Cam 2-Split">게임 + 코너 캠 자동 2분할</h3>
+          <p data-ko="게임 방송은 상단에 게임 정중앙, 하단에 코너 캠을 자동 분할하고 클립·합방 PIP 오인 전환을 방지합니다." data-en="Splits gameplay on top and the corner cam on bottom automatically while guarding corner host lock.">게임 방송은 상단에 게임 정중앙, 하단에 코너 캠을 자동 분할하고 클립·합방 PIP 오인 전환을 방지합니다.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-ko="화자 · 댄스 우선 전환" data-en="Speaker &amp; Dance Priority">화자 · 댄스 우선 전환</h3>
+          <p data-ko="합방 시 입 움직임이 지속되는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다." data-en="Switches focus to active speakers or foreground dancers during multi-person streams.">합방 시 입 움직임이 지속되는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-ko="투명 채팅 · 볼륨 양방향 동기화" data-en="Transparent Chat &amp; Volume Sync">투명 채팅 · 볼륨 양방향 동기화</h3>
+          <p data-ko="세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, 플레이어 볼륨/음소거 동기화를 지원합니다." data-en="Blends live chat transparently onto the 9:16 stage and keeps native mute/volume synced.">세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, 플레이어 볼륨/음소거 동기화를 지원합니다.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-ko="간소화 팝업 + 상세 설정 스튜디오" data-en="Simple Popup + Studio Options">간소화 팝업 + 상세 설정 스튜디오</h3>
+          <p data-ko="팝업에서는 필수 기능만 빠르게 켜고 끄고, 상세 설정에서 데드존·비율·개인 프리셋을 저장할 수 있습니다." data-en="Quick toggles in the popup plus deep gimbal, split ratio, and custom preset tools in Detailed Settings.">팝업에서는 필수 기능만 빠르게 켜고 끄고, 상세 설정에서 데드존·비율·개인 프리셋을 저장할 수 있습니다.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-ko="100% 로컬 처리 · 개인정보 무수집" data-en="100% Local AI · Zero Tracking">100% 로컬 처리 · 개인정보 무수집</h3>
+          <p data-ko="어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC에서만 처리합니다." data-en="All AI models run locally inside your browser. Zero frames or history leave your device.">어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC에서만 처리합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide">
+      <h2 class="section-title" data-ko="한눈에 보는 FocusSplit AI 가이드" data-en="FocusSplit AI Visual Guide">한눈에 보는 FocusSplit AI 가이드</h2>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <img src="assets/guide-focus.png" alt="9:16 AI Focus Mode Guide" />
+          <h3 data-ko="1. 9:16 AI 세로 인물 포커스 (Alt+F)" data-en="1. 9:16 AI Vertical Focus (Alt+F)">1. 9:16 AI 세로 인물 포커스 (Alt+F)</h3>
+          <p data-ko="플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다." data-en="Click the toolbar icon or press Alt+F to lock onto the speaker or performer in 9:16 portrait view.">플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <img src="assets/guide-split.png" alt="Game + Cam 2-Split Mode Guide" />
+          <h3 data-ko="2. 게임 + 코너 캠 자동 2분할 모드" data-en="2. Automatic Game + Cam 2-Split Mode">2. 게임 + 코너 캠 자동 2분할 모드</h3>
+          <p data-ko="상단 게임 정중앙 유지 + 하단 코너 캠 자동 분할로 세로 모니터에서도 게임과 스트리머 리액션을 동시에 볼 수 있습니다." data-en="Splits gameplay on top and the corner cam on bottom automatically so you never miss game action or streamer reactions.">상단 게임 정중앙 유지 + 하단 코너 캠 자동 분할로 세로 모니터에서도 게임과 스트리머 리액션을 동시에 볼 수 있습니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <img src="assets/guide-settings.png" alt="Simple Popup and Detailed Options Page Guide" />
+          <h3 data-ko="3. 간소화된 팝업 + 상세 설정 스튜디오" data-en="3. Streamlined Popup + Detailed Settings Studio">3. 간소화된 팝업 + 상세 설정 스튜디오</h3>
+          <p data-ko="팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다." data-en="Control core switches cleanly from the popup, or open Detailed Settings for fine-grained gimbal, split &amp; preset tuning.">팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="setup">
+      <h2 class="section-title" data-ko="단축키 &amp; 세로모드 세팅 팁" data-en="Shortcuts &amp; Vertical Setup Tips">단축키 &amp; 세로모드 세팅 팁</h2>
+      <p class="section-sub" data-ko="피벗(세로 회전) 모니터나 세로 분할 창을 두고 일반 프리셋(FHD) + 자동 2분할을 켜두면 가장 쾌적하게 감상할 수 있습니다." data-en="Use Balanced preset (FHD) with Auto 2-Split enabled on a pivot vertical monitor or portrait side-window for the cleanest viewing experience.">피벗(세로 회전) 모니터나 세로 분할 창을 두고 일반 프리셋(FHD) + 자동 2분할을 켜두면 가장 쾌적하게 감상할 수 있습니다.</p>
+      <div class="shortcut-grid">
+        <div class="shortcut-box"><span class="kbd">Alt+F</span><span data-ko="포커스 모드 켜기 / 끄기" data-en="Toggle Focus Mode">포커스 모드 켜기 / 끄기</span></div>
+        <div class="shortcut-box"><span class="kbd">Tab</span><span data-ko="다른 인물 전환" data-en="Switch Person">다른 인물 전환</span></div>
+        <div class="shortcut-box"><span class="kbd">F</span><span data-ko="전체화면 전환 (세로 모니터 추천)" data-en="Toggle Fullscreen">전체화면 전환 (세로 모니터 추천)</span></div>
+        <div class="shortcut-box"><span class="kbd">M</span><span data-ko="음소거 / 해제 (네이티브 동기화)" data-en="Mute / Unmute Sync">음소거 / 해제 (네이티브 동기화)</span></div>
+        <div class="shortcut-box"><span class="kbd">Drag / Wheel</span><span data-ko="수동 구도 이동 및 줌 조절" data-en="Manual Pan &amp; Zoom">수동 구도 이동 및 줌 조절</span></div>
+        <div class="shortcut-box"><span class="kbd">Esc / Space</span><span data-ko="Esc: 포커스 종료 · Space: VOD 재생/일시정지" data-en="Esc: Exit Focus · Space: VOD Play/Pause">Esc: 포커스 종료 · Space: VOD 재생/일시정지</span></div>
+      </div>
+    </section>
+
+    <!-- Google AdSense Bottom Display Slot (배포 도메인 승인 후 삽입) -->
+
+    <footer>
+      <span>© 2026 FocusSplit AI · 100% Local WebGPU/WASM Inference</span>
+      <div>
+        <a href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer">Ko-fi</a> ·
+        <a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy Policy">개인정보 처리방침</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      let lang = (navigator.language || 'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en';
+      const btn = document.getElementById('btnLangToggle');
+      function applyLang() {
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-ko][data-en]').forEach(function (el) {
+          el.textContent = lang === 'ko' ? el.getAttribute('data-ko') : el.getAttribute('data-en');
+        });
+      }
+      if (btn) {
+        btn.addEventListener('click', function () {
+          lang = lang === 'ko' ? 'en' : 'ko';
+          applyLang();
+        });
+      }
+      applyLang();
+    })();
+  </script>
+</body>
+</html>
