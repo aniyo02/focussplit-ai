@@ -3,10 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FocusSplit AI — 방송 AI 세로모드 · 2분할 공식 가이드</title>
-  <meta name="description" content="숲, 치지직, 유튜브, 트위치, 킥 방송을 100% 로컬 AI로 9:16 세로 집중 및 게임+캠 2분할 모드로 시청하는 크롬 확장 프로그램 공식 가이드." />
+  <title>FocusSplit AI — 방송 AI 세로모드 · 2분할 공식 가이드 (숲·치지직·유튜브·트위치·킥)</title>
+  <meta name="description" content="숲(SOOP), 치지직(CHZZK), 유튜브, 트위치, 킥 방송을 100% 로컬 AI로 9:16 세로 집중 및 게임+캠 2분할 모드로 시청하는 무료 크롬·웨일·엣지 확장 프로그램 공식 가이드." />
+  <meta name="keywords" content="FocusSplit AI, 치지직 세로모드, 숲 세로모드, 방송 2분할, 피벗 모니터 방송, 세로 모니터 트위치, 유튜브 라이브 세로모드, CHZZK vertical monitor, SOOP split screen, Twitch 9:16 extension" />
+  <meta name="google-site-verification" content="ZAgwWTKQTH5Oou9n-1CGhxL8s8S1-C9DvVJQLaEQqm4" />
+  <meta name="naver-site-verification" content="7d799dc47652791f238736d2af8cb9461aea40e1" />
+  <link rel="canonical" href="https://aniyo02.github.io/focussplit-ai/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FocusSplit AI" />
+  <meta property="og:title" content="FocusSplit AI — 9:16 AI Vertical Focus &amp; Game+Cam 2-Split" />
+  <meta property="og:description" content="Free 100% local AI browser extension for pivot &amp; vertical monitors. Watch SOOP, CHZZK, YouTube, Twitch &amp; Kick in 9:16 subject focus or live Game + Cam 2-Split." />
+  <meta property="og:url" content="https://aniyo02.github.io/focussplit-ai/" />
+  <meta property="og:image" content="https://aniyo02.github.io/focussplit-ai/assets/hero-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FocusSplit AI — 9:16 AI Vertical Focus &amp; Game+Cam 2-Split" />
+  <meta name="twitter:description" content="Free 100% local AI extension for vertical monitors across SOOP, CHZZK, YouTube, Twitch &amp; Kick." />
+  <meta name="twitter:image" content="https://aniyo02.github.io/focussplit-ai/assets/hero-banner.png" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FocusSplit AI",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Windows, macOS, Linux, ChromeOS",
+    "softwareVersion": "2.0.2",
+    "url": "https://aniyo02.github.io/focussplit-ai/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/ggfohlkdhdhdomaamcclhjildpoeidgm",
+    "image": "https://aniyo02.github.io/focussplit-ai/assets/hero-banner.png",
+    "description": "Free 100% local ONNX AI browser extension that turns SOOP, CHZZK, YouTube, Twitch, and Kick livestreams into 9:16 portrait focus or Game + Cam 2-Split layouts for vertical monitors.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "FocusSplit AI",
+      "email": "aniyo02020202@gmail.com"
+    }
+  }
+  </script>
   <!--
     Google AdSense Ready Slot (외부 공개 웹사이트 전용)
     배포 도메인 승인 후 ca-pub-XXXXXXXXXXXXXXXX 를 입력해 활성화하세요:
@@ -22,7 +60,9 @@
       </a>
       <div class="nav-right">
         <a class="nav-link" href="#features" data-ko="핵심 기능" data-en="Features">핵심 기능</a>
+        <a class="nav-link" href="#demo" data-ko="데모 영상" data-en="Demo Video">데모 영상</a>
         <a class="nav-link" href="#guide" data-ko="사용 가이드" data-en="Visual Guide">사용 가이드</a>
+        <a class="nav-link" href="#changelog" data-ko="업데이트 내역" data-en="Changelog">업데이트 내역</a>
         <a class="nav-link" href="#setup" data-ko="세팅 팁" data-en="Setup Tips">세팅 팁</a>
         <a class="nav-link" href="privacy.html" data-ko="개인정보 보호" data-en="Privacy">개인정보 보호</a>
         <button type="button" class="lang-btn" id="btnLangToggle">EN / 한국어</button>
@@ -34,7 +74,7 @@
     <div class="cta-bar">
       <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ggfohlkdhdhdomaamcclhjildpoeidgm" target="_blank" rel="noopener noreferrer" data-ko="Chrome 웹 스토어에서 설치" data-en="Install on Chrome Web Store">Chrome 웹 스토어에서 설치</a>
       <a class="btn btn-kofi" href="#guide" data-ko="기능 · 사용법 보기" data-en="Explore Visual Guide">기능 · 사용법 보기</a>
-      <a class="btn btn-kofi" href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer" data-ko="개발자 커피 후원 (Ko-fi)" data-en="Support on Ko-fi">개발자 커피 후원 (Ko-fi)</a>
+      <a class="btn btn-kofi" href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer" title="Ko-fi" data-ko="개발자 응원하기" data-en="Support the Developer">개발자 응원하기</a>
     </div>
 
     <!-- Google AdSense Top Display Slot (배포 도메인 승인 후 삽입) -->
@@ -70,6 +110,16 @@
       </div>
     </section>
 
+    <section id="demo">
+      <h2 class="section-title" data-ko="실제 작동 데모 영상" data-en="Live Feature Demo Video">실제 작동 데모 영상</h2>
+      <p class="section-sub" data-ko="9:16 인물 포커스 추론과 2분할 경계선 드래그가 동일한 16:9 원본 프레임에서 어떻게 동작하는지 확인하세요." data-en="Watch how 9:16 AI subject tracking and live draggable 2-Split framing operate on the exact same 16:9 stream.">9:16 인물 포커스 추론과 2분할 경계선 드래그가 동일한 16:9 원본 프레임에서 어떻게 동작하는지 확인하세요.</p>
+      <div class="video-card">
+        <video id="demoVideo" class="video-player" controls playsinline preload="metadata" poster="assets/hero-banner.png">
+          <source id="demoVideoSrc" src="assets/promo-video-ko-1080p.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
     <section id="guide">
       <h2 class="section-title" data-ko="한눈에 보는 FocusSplit AI 가이드" data-en="FocusSplit AI Visual Guide">한눈에 보는 FocusSplit AI 가이드</h2>
       <div class="guide-grid">
@@ -89,6 +139,45 @@
           <img src="assets/guide-settings.png" alt="Simple Popup and Detailed Options Page Guide" />
           <h3 data-ko="3. 간소화된 팝업 + 상세 설정 스튜디오" data-en="3. Streamlined Popup + Detailed Settings Studio">3. 간소화된 팝업 + 상세 설정 스튜디오</h3>
           <p data-ko="팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다." data-en="Control core switches cleanly from the popup, or open Detailed Settings for fine-grained gimbal, split &amp; preset tuning.">팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="changelog">
+      <h2 class="section-title" data-ko="최신 업데이트 내역" data-en="Latest Release Notes">최신 업데이트 내역</h2>
+      <p class="section-sub" data-ko="크롬 웹 스토어 배포 기준 변경 사항 및 플랫폼 호환성 개선 기록입니다." data-en="Release history and 5-platform stability improvements for Chrome Web Store updates.">크롬 웹 스토어 배포 기준 변경 사항 및 플랫폼 호환성 개선 기록입니다.</p>
+      <div class="changelog-list">
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill">v2.0.2</span>
+            <span class="release-date">2026-12-06</span>
+          </div>
+          <ul>
+            <li data-ko="2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 고정해 부드럽게 2분할 시청 가능" data-en="Added Manual Cam Lock (Cam Auto-Track ON/OFF) in 2-Split mode so plushie, animal, and non-human character avatar streams can be pinned cleanly in 2-Split">2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 고정해 부드럽게 2분할 시청 가능</li>
+            <li data-ko="2분할 ON 시 항상 2분할 유지, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 자동 해제 제거" data-en="Removed automatic 2-Split fallback so 2-Split ON stays in 2-Split and 2-Split OFF stays in single-person focus mode">2분할 ON 시 항상 2분할 유지, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 자동 해제 제거</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-prev">v2.0.1</span>
+            <span class="release-date">2026-12-03</span>
+          </div>
+          <ul>
+            <li data-ko="유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 HUD 방송인 이름 보호" data-en="Fixed YouTube Live rolling-number odometer viewer count overflow, added multi-locale parsing, and protected HUD streamer names">유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 HUD 방송인 이름 보호</li>
+            <li data-ko="AI 트래커 전용 통신 채널 격리, 초기 연결 4초 응답 감시 자동 복구, 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어" data-en="Added dedicated MessageChannel tracker isolation, 4s startup handshake auto-recovery, 12-slot multi-speaker mouth pooling, and finite box guards">AI 트래커 전용 통신 채널 격리, 초기 연결 4초 응답 감시 자동 복구, 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어</li>
+            <li data-ko="2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정" data-en="Added 60Hz 2-Split render context cache, lighter chat overlay compositing, and corner-cam click anchor fixes">2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정</li>
+            <li data-ko="치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정" data-en="Optimized CHZZK chat container lookup cache and fixed popup/options startup &amp; slider storage race conditions">치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정</li>
+          </ul>
+        </article>
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-prev">v2.0.0</span>
+            <span class="release-date">2026-12-02</span>
+          </div>
+          <ul>
+            <li data-ko="숲(SOOP)·치지직·유튜브·트위치·킥 5대 플랫폼 정식 지원 및 10개 언어 현지화" data-en="Launched full 5-platform support (SOOP, CHZZK, YouTube, Twitch, Kick) with 10-language localization">숲(SOOP)·치지직·유튜브·트위치·킥 5대 플랫폼 정식 지원 및 10개 언어 현지화</li>
+            <li data-ko="경계선 드래그 2분할(35~70%), 채널별 구도 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 분리" data-en="Added live draggable 2-Split divider (35–70%), per-channel framing memory, auto Light/Dark UI theme, and Studio Options">경계선 드래그 2분할(35~70%), 채널별 구도 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 분리</li>
+          </ul>
         </article>
       </div>
     </section>
@@ -121,11 +210,22 @@
     (function () {
       let lang = (navigator.language || 'ko').toLowerCase().startsWith('ko') ? 'ko' : 'en';
       const btn = document.getElementById('btnLangToggle');
+      const demoVideo = document.getElementById('demoVideo');
+      const demoVideoSrc = document.getElementById('demoVideoSrc');
       function applyLang() {
         document.documentElement.lang = lang;
         document.querySelectorAll('[data-ko][data-en]').forEach(function (el) {
           el.textContent = lang === 'ko' ? el.getAttribute('data-ko') : el.getAttribute('data-en');
         });
+        if (demoVideo && demoVideoSrc) {
+          const nextSrc = lang === 'ko' ? 'assets/promo-video-ko-1080p.mp4' : 'assets/promo-video-en-1080p.mp4';
+          if (demoVideoSrc.getAttribute('src') !== nextSrc) {
+            const wasPlaying = !demoVideo.paused;
+            demoVideoSrc.setAttribute('src', nextSrc);
+            demoVideo.load();
+            if (wasPlaying) demoVideo.play().catch(function () {});
+          }
+        }
       }
       if (btn) {
         btn.addEventListener('click', function () {

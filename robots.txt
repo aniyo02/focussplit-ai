@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aniyo02.github.io/focussplit-ai/sitemap.xml
