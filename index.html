@@ -10,14 +10,16 @@
   <meta name="naver-site-verification" content="7d799dc47652791f238736d2af8cb9461aea40e1" />
   <link rel="canonical" href="https://aniyo02.github.io/focussplit-ai/" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="FocusSplit AI" />
-  <meta property="og:title" content="FocusSplit AI — 9:16 AI Vertical Focus &amp; Game+Cam 2-Split" />
-  <meta property="og:description" content="Free 100% local AI browser extension for pivot &amp; vertical monitors. Watch SOOP, CHZZK, YouTube, Twitch &amp; Kick in 9:16 subject focus or live Game + Cam 2-Split." />
+  <meta property="og:title" content="FocusSplit AI — 방송 AI 세로모드 · 2분할 공식 가이드" />
+  <meta property="og:description" content="숲·치지직·유튜브·트위치·킥 방송을 100% 로컬 AI로 9:16 세로 집중 및 게임+캠 2분할 모드로 시청하는 무료 브라우저 확장 프로그램." />
   <meta property="og:url" content="https://aniyo02.github.io/focussplit-ai/" />
   <meta property="og:image" content="https://aniyo02.github.io/focussplit-ai/assets/hero-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="FocusSplit AI — 9:16 AI Vertical Focus &amp; Game+Cam 2-Split" />
-  <meta name="twitter:description" content="Free 100% local AI extension for vertical monitors across SOOP, CHZZK, YouTube, Twitch &amp; Kick." />
+  <meta name="twitter:title" content="FocusSplit AI — 방송 AI 세로모드 · 2분할 공식 가이드" />
+  <meta name="twitter:description" content="숲·치지직·유튜브·트위치·킥 5대 플랫폼 지원 무료 100% 로컬 AI 9:16 집중 &amp; 2분할 확장 프로그램." />
   <meta name="twitter:image" content="https://aniyo02.github.io/focussplit-ai/assets/hero-banner.png" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="style.css" />
@@ -62,8 +64,8 @@
         <a class="nav-link" href="#features" data-ko="핵심 기능" data-en="Features">핵심 기능</a>
         <a class="nav-link" href="#demo" data-ko="데모 영상" data-en="Demo Video">데모 영상</a>
         <a class="nav-link" href="#guide" data-ko="사용 가이드" data-en="Visual Guide">사용 가이드</a>
-        <a class="nav-link" href="#changelog" data-ko="업데이트 내역" data-en="Changelog">업데이트 내역</a>
         <a class="nav-link" href="#setup" data-ko="세팅 팁" data-en="Setup Tips">세팅 팁</a>
+        <a class="nav-link" href="#changelog" data-ko="패치 내역" data-en="Patch Notes">패치 내역</a>
         <a class="nav-link" href="privacy.html" data-ko="개인정보 보호" data-en="Privacy">개인정보 보호</a>
         <button type="button" class="lang-btn" id="btnLangToggle">EN / 한국어</button>
       </div>
@@ -72,40 +74,47 @@
     <img class="hero-img" src="assets/hero-banner.png" alt="FocusSplit AI 9:16 Vertical & 2-Split Guide Banner" />
 
     <div class="cta-bar">
-      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ggfohlkdhdhdomaamcclhjildpoeidgm" target="_blank" rel="noopener noreferrer" data-ko="Chrome 웹 스토어에서 설치" data-en="Install on Chrome Web Store">Chrome 웹 스토어에서 설치</a>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ggfohlkdhdhdomaamcclhjildpoeidgm" target="_blank" rel="noopener noreferrer" data-ko="Chrome 웹 스토어에서 설치 (무료)" data-en="Install on Chrome Web Store (Free)">Chrome 웹 스토어에서 설치 (무료)</a>
       <a class="btn btn-kofi" href="#guide" data-ko="기능 · 사용법 보기" data-en="Explore Visual Guide">기능 · 사용법 보기</a>
+      <a class="btn btn-kofi" href="#changelog" data-ko="역대 패치 내역" data-en="Patch History">역대 패치 내역</a>
       <a class="btn btn-kofi" href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer" title="Ko-fi" data-ko="개발자 응원하기" data-en="Support the Developer">개발자 응원하기</a>
+    </div>
+    <div class="status-strip">
+      <span class="status-chip is-accent" data-ko="최신 버전 v2.0.2" data-en="Latest v2.0.2">최신 버전 v2.0.2</span>
+      <span class="status-chip" data-ko="Chrome · 웨일 · Edge 호환 (웨일·Edge 스토어 심사 중)" data-en="Chrome · Whale · Edge Compatible (Whale &amp; Edge Stores in review)">Chrome · 웨일 · Edge 호환 (웨일·Edge 스토어 심사 중)</span>
+      <span class="status-chip" data-ko="숲 · 치지직 · 유튜브 · 트위치 · 킥" data-en="SOOP · CHZZK · YouTube · Twitch · Kick">숲 · 치지직 · 유튜브 · 트위치 · 킥</span>
+      <span class="status-chip" data-ko="100% 무료 · 로컬 AI · 10개 언어" data-en="100% Free · Local AI · 10 Languages">100% 무료 · 로컬 AI · 10개 언어</span>
     </div>
 
     <!-- Google AdSense Top Display Slot (배포 도메인 승인 후 삽입) -->
 
     <section id="features">
       <h2 class="section-title" data-ko="왜 FocusSplit AI 인가요?" data-en="Why FocusSplit AI?">왜 FocusSplit AI 인가요?</h2>
-      <p class="section-sub" data-ko="숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다." data-en="Works seamlessly across SOOP, CHZZK, YouTube, Twitch & Kick using 100% in-browser local WebGPU/WASM AI.">숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다.</p>
+      <p class="section-sub" data-ko="숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다." data-en="Works seamlessly across SOOP, CHZZK, YouTube, Twitch &amp; Kick using 100% in-browser local WebGPU/WASM AI.">숲 · 치지직 · 유튜브 · 트위치 · 킥 5대 플랫폼을 브라우저 내 100% 로컬 AI(WebGPU/WASM)로 끊김 없이 변환합니다.</p>
       <div class="feature-grid">
         <div class="feature-card">
           <h3 data-ko="9:16 AI 인물 자동 포커스" data-en="9:16 AI Subject Focus">9:16 AI 인물 자동 포커스</h3>
-          <p data-ko="듀얼 얼굴 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다." data-en="Dual ONNX face detection and anti-wobble smoothing keep your streamer centered smoothly.">듀얼 얼굴 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다.</p>
+          <p data-ko="듀얼 ONNX 얼굴·인물 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다." data-en="Dual ONNX face &amp; subject detection with anti-wobble smoothing keeps your streamer centered smoothly.">듀얼 ONNX 얼굴·인물 인식과 스무딩 짐벌로 작은 떨림 없이 인물 중심으로 프레임을 고정·추적합니다.</p>
         </div>
         <div class="feature-card">
-          <h3 data-ko="게임 + 코너 캠 자동 2분할" data-en="Auto Game + Cam 2-Split">게임 + 코너 캠 자동 2분할</h3>
-          <p data-ko="게임 방송은 상단에 게임 정중앙, 하단에 코너 캠을 자동 분할하고 클립·합방 PIP 오인 전환을 방지합니다." data-en="Splits gameplay on top and the corner cam on bottom automatically while guarding corner host lock.">게임 방송은 상단에 게임 정중앙, 하단에 코너 캠을 자동 분할하고 클립·합방 PIP 오인 전환을 방지합니다.</p>
+          <h3 data-ko="게임 + 캠 2분할 &amp; 수동 캠 고정" data-en="Game + Cam 2-Split &amp; Manual Cam Lock">게임 + 캠 2분할 &amp; 수동 캠 고정</h3>
+          <p data-ko="2분할 ON 시 상단 게임·하단 캠을 항상 유지합니다. 캠 자동 추적을 끄면 곰인형·동물·캐릭터 아바타 방송도 원하는 위치에 고정해 부드럽게 볼 수 있습니다." data-en="Keeps gameplay on top and cam on bottom whenever 2-Split is ON. Turn off Cam Auto-Track to pin plushie, animal, or character avatar streams anywhere you want.">2분할 ON 시 상단 게임·하단 캠을 항상 유지합니다. 캠 자동 추적을 끄면 곰인형·동물·캐릭터 아바타 방송도 원하는 위치에 고정해 부드럽게 볼 수 있습니다.</p>
         </div>
         <div class="feature-card">
           <h3 data-ko="화자 · 댄스 우선 전환" data-en="Speaker &amp; Dance Priority">화자 · 댄스 우선 전환</h3>
-          <p data-ko="합방 시 입 움직임이 지속되는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다." data-en="Switches focus to active speakers or foreground dancers during multi-person streams.">합방 시 입 움직임이 지속되는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다.</p>
+          <p data-ko="합방 시 12슬롯 입 움직임 감지로 말하고 있는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다." data-en="Uses 12-slot mouth-motion tracking to switch focus naturally to active speakers or foreground dancers during collabs.">합방 시 12슬롯 입 움직임 감지로 말하고 있는 화자나 전면에 나와 춤추는 인물로 자연스럽게 포커스를 옮깁니다.</p>
         </div>
         <div class="feature-card">
           <h3 data-ko="투명 채팅 · 볼륨 양방향 동기화" data-en="Transparent Chat &amp; Volume Sync">투명 채팅 · 볼륨 양방향 동기화</h3>
-          <p data-ko="세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, 플레이어 볼륨/음소거 동기화를 지원합니다." data-en="Blends live chat transparently onto the 9:16 stage and keeps native mute/volume synced.">세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, 플레이어 볼륨/음소거 동기화를 지원합니다.</p>
+          <p data-ko="세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, VOD 시크바, 플레이어 볼륨/음소거 동기화를 지원합니다." data-en="Blends live chat transparently onto the 9:16 stage with scroll toggle, VOD seek bar, and native mute/volume sync.">세로 화면 위 반투명 채팅 오버레이와 스크롤 토글, VOD 시크바, 플레이어 볼륨/음소거 동기화를 지원합니다.</p>
         </div>
         <div class="feature-card">
           <h3 data-ko="간소화 팝업 + 상세 설정 스튜디오" data-en="Simple Popup + Studio Options">간소화 팝업 + 상세 설정 스튜디오</h3>
-          <p data-ko="팝업에서는 필수 기능만 빠르게 켜고 끄고, 상세 설정에서 데드존·비율·개인 프리셋을 저장할 수 있습니다." data-en="Quick toggles in the popup plus deep gimbal, split ratio, and custom preset tools in Detailed Settings.">팝업에서는 필수 기능만 빠르게 켜고 끄고, 상세 설정에서 데드존·비율·개인 프리셋을 저장할 수 있습니다.</p>
+          <p data-ko="경계선 드래그(35~70%), 채널별 구도 자동 기억, Chrome 라이트/다크 자동 테마, 10개 언어 UI와 정밀 프리셋을 제공합니다." data-en="Live draggable divider (35–70%), per-channel framing memory, auto Light/Dark theme, 10 UI languages, and custom presets.">경계선 드래그(35~70%), 채널별 구도 자동 기억, Chrome 라이트/다크 자동 테마, 10개 언어 UI와 정밀 프리셋을 제공합니다.</p>
         </div>
         <div class="feature-card">
           <h3 data-ko="100% 로컬 처리 · 개인정보 무수집" data-en="100% Local AI · Zero Tracking">100% 로컬 처리 · 개인정보 무수집</h3>
-          <p data-ko="어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC에서만 처리합니다." data-en="All AI models run locally inside your browser. Zero frames or history leave your device.">어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC에서만 처리합니다.</p>
+          <p data-ko="어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC 브라우저 내부에서만 처리합니다." data-en="All AI models run locally inside your browser. Zero frames or viewing history ever leave your device.">어떠한 영상 프레임이나 시청 기록도 외부 서버로 전송하지 않고 내 PC 브라우저 내부에서만 처리합니다.</p>
         </div>
       </div>
     </section>
@@ -126,72 +135,114 @@
         <article class="guide-card">
           <img src="assets/guide-focus.png" alt="9:16 AI Focus Mode Guide" />
           <h3 data-ko="1. 9:16 AI 세로 인물 포커스 (Alt+F)" data-en="1. 9:16 AI Vertical Focus (Alt+F)">1. 9:16 AI 세로 인물 포커스 (Alt+F)</h3>
-          <p data-ko="플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다." data-en="Click the toolbar icon or press Alt+F to lock onto the speaker or performer in 9:16 portrait view.">플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다.</p>
+          <p data-ko="플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다. 2분할을 끄면 항상 1인 포커스 모드로 동작합니다." data-en="Click the player icon or press Alt+F to track faces, speakers, and motion in 9:16 portrait view. Keeping 2-Split OFF stays cleanly in single-person Focus mode.">플레이어 우측 하단 아이콘 또는 단축키 Alt+F를 누르면 얼굴·화자·움직임을 실시간으로 추적해 세로 화면에 맞춥니다. 2분할을 끄면 항상 1인 포커스 모드로 동작합니다.</p>
         </article>
 
         <article class="guide-card">
           <img src="assets/guide-split.png" alt="Game + Cam 2-Split Mode Guide" />
-          <h3 data-ko="2. 게임 + 코너 캠 자동 2분할 모드" data-en="2. Automatic Game + Cam 2-Split Mode">2. 게임 + 코너 캠 자동 2분할 모드</h3>
-          <p data-ko="상단 게임 정중앙 유지 + 하단 코너 캠 자동 분할로 세로 모니터에서도 게임과 스트리머 리액션을 동시에 볼 수 있습니다." data-en="Splits gameplay on top and the corner cam on bottom automatically so you never miss game action or streamer reactions.">상단 게임 정중앙 유지 + 하단 코너 캠 자동 분할로 세로 모니터에서도 게임과 스트리머 리액션을 동시에 볼 수 있습니다.</p>
+          <h3 data-ko="2. 게임 + 코너 캠 2분할 &amp; 수동 캠 고정" data-en="2. Game + Cam 2-Split &amp; Manual Cam Lock">2. 게임 + 코너 캠 2분할 &amp; 수동 캠 고정</h3>
+          <p data-ko="2분할을 켜면 상단에 게임 화면, 하단에 스트리머 캠을 항상 분할 표시하며 경계선 드래그로 비율(35~70%)을 조절할 수 있습니다. 곰인형·동물·캐릭터 아바타 방송은 '캠 자동 추적'을 끄고 하단 캠을 드래그·휠 줌(최대 4.0×)해 원하는 위치에 고정하세요." data-en="Turn 2-Split ON to keep gameplay on top and the streamer cam on bottom with a draggable divider (35–70%). For plushie, animal, or non-human avatar streams, turn Cam Auto-Track OFF and drag/zoom (up to 4.0×) to pin the cam frame cleanly.">2분할을 켜면 상단에 게임 화면, 하단에 스트리머 캠을 항상 분할 표시하며 경계선 드래그로 비율(35~70%)을 조절할 수 있습니다. 곰인형·동물·캐릭터 아바타 방송은 '캠 자동 추적'을 끄고 하단 캠을 드래그·휠 줌(최대 4.0×)해 원하는 위치에 고정하세요.</p>
         </article>
 
         <article class="guide-card">
           <img src="assets/guide-settings.png" alt="Simple Popup and Detailed Options Page Guide" />
           <h3 data-ko="3. 간소화된 팝업 + 상세 설정 스튜디오" data-en="3. Streamlined Popup + Detailed Settings Studio">3. 간소화된 팝업 + 상세 설정 스튜디오</h3>
-          <p data-ko="팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다." data-en="Control core switches cleanly from the popup, or open Detailed Settings for fine-grained gimbal, split &amp; preset tuning.">팝업에서는 포커스 토글·프리셋·핵심 스위치만 간편하게 제어하고, 상세 설정에서 모든 세부 옵션을 커스텀할 수 있습니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="changelog">
-      <h2 class="section-title" data-ko="최신 업데이트 내역" data-en="Latest Release Notes">최신 업데이트 내역</h2>
-      <p class="section-sub" data-ko="크롬 웹 스토어 배포 기준 변경 사항 및 플랫폼 호환성 개선 기록입니다." data-en="Release history and 5-platform stability improvements for Chrome Web Store updates.">크롬 웹 스토어 배포 기준 변경 사항 및 플랫폼 호환성 개선 기록입니다.</p>
-      <div class="changelog-list">
-        <article class="changelog-card">
-          <div class="changelog-head">
-            <span class="version-pill">v2.0.2</span>
-            <span class="release-date">2026-12-06</span>
-          </div>
-          <ul>
-            <li data-ko="2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 고정해 부드럽게 2분할 시청 가능" data-en="Added Manual Cam Lock (Cam Auto-Track ON/OFF) in 2-Split mode so plushie, animal, and non-human character avatar streams can be pinned cleanly in 2-Split">2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 고정해 부드럽게 2분할 시청 가능</li>
-            <li data-ko="2분할 ON 시 항상 2분할 유지, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 자동 해제 제거" data-en="Removed automatic 2-Split fallback so 2-Split ON stays in 2-Split and 2-Split OFF stays in single-person focus mode">2분할 ON 시 항상 2분할 유지, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 자동 해제 제거</li>
-          </ul>
-        </article>
-        <article class="changelog-card">
-          <div class="changelog-head">
-            <span class="version-pill is-prev">v2.0.1</span>
-            <span class="release-date">2026-12-03</span>
-          </div>
-          <ul>
-            <li data-ko="유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 HUD 방송인 이름 보호" data-en="Fixed YouTube Live rolling-number odometer viewer count overflow, added multi-locale parsing, and protected HUD streamer names">유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 HUD 방송인 이름 보호</li>
-            <li data-ko="AI 트래커 전용 통신 채널 격리, 초기 연결 4초 응답 감시 자동 복구, 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어" data-en="Added dedicated MessageChannel tracker isolation, 4s startup handshake auto-recovery, 12-slot multi-speaker mouth pooling, and finite box guards">AI 트래커 전용 통신 채널 격리, 초기 연결 4초 응답 감시 자동 복구, 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어</li>
-            <li data-ko="2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정" data-en="Added 60Hz 2-Split render context cache, lighter chat overlay compositing, and corner-cam click anchor fixes">2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정</li>
-            <li data-ko="치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정" data-en="Optimized CHZZK chat container lookup cache and fixed popup/options startup &amp; slider storage race conditions">치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정</li>
-          </ul>
-        </article>
-        <article class="changelog-card">
-          <div class="changelog-head">
-            <span class="version-pill is-prev">v2.0.0</span>
-            <span class="release-date">2026-12-02</span>
-          </div>
-          <ul>
-            <li data-ko="숲(SOOP)·치지직·유튜브·트위치·킥 5대 플랫폼 정식 지원 및 10개 언어 현지화" data-en="Launched full 5-platform support (SOOP, CHZZK, YouTube, Twitch, Kick) with 10-language localization">숲(SOOP)·치지직·유튜브·트위치·킥 5대 플랫폼 정식 지원 및 10개 언어 현지화</li>
-            <li data-ko="경계선 드래그 2분할(35~70%), 채널별 구도 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 분리" data-en="Added live draggable 2-Split divider (35–70%), per-channel framing memory, auto Light/Dark UI theme, and Studio Options">경계선 드래그 2분할(35~70%), 채널별 구도 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 분리</li>
-          </ul>
+          <p data-ko="팝업에서는 포커스 토글·2분할·캠 자동 추적·프리셋 등 핵심 스위치만 빠르게 제어하고, 상세 설정에서 데드존·화자 지연·채널별 구도 기억을 세밀하게 커스텀할 수 있습니다." data-en="Toggle Focus, 2-Split, Cam Auto-Track, and presets right from the popup, or open Detailed Settings for fine-grained gimbal, speaker cooldown, and per-channel framing tuning.">팝업에서는 포커스 토글·2분할·캠 자동 추적·프리셋 등 핵심 스위치만 빠르게 제어하고, 상세 설정에서 데드존·화자 지연·채널별 구도 기억을 세밀하게 커스텀할 수 있습니다.</p>
         </article>
       </div>
     </section>
 
     <section id="setup">
       <h2 class="section-title" data-ko="단축키 &amp; 세로모드 세팅 팁" data-en="Shortcuts &amp; Vertical Setup Tips">단축키 &amp; 세로모드 세팅 팁</h2>
-      <p class="section-sub" data-ko="피벗(세로 회전) 모니터나 세로 분할 창을 두고 일반 프리셋(FHD) + 자동 2분할을 켜두면 가장 쾌적하게 감상할 수 있습니다." data-en="Use Balanced preset (FHD) with Auto 2-Split enabled on a pivot vertical monitor or portrait side-window for the cleanest viewing experience.">피벗(세로 회전) 모니터나 세로 분할 창을 두고 일반 프리셋(FHD) + 자동 2분할을 켜두면 가장 쾌적하게 감상할 수 있습니다.</p>
+      <p class="section-sub" data-ko="피벗(세로 회전) 모니터나 세로 분할 창에서는 일반 프리셋(FHD)을 권장합니다. 게임 방송은 2분할 ON, 얼굴 인식이 어려운 캐릭터 아바타 방송은 '캠 자동 추적 OFF'로 수동 고정해 보세요." data-en="Use Balanced preset (FHD) on a pivot vertical monitor or portrait side-window. Turn 2-Split ON for gaming streams, and toggle Cam Auto-Track OFF to manually pin non-human character avatars.">피벗(세로 회전) 모니터나 세로 분할 창에서는 일반 프리셋(FHD)을 권장합니다. 게임 방송은 2분할 ON, 얼굴 인식이 어려운 캐릭터 아바타 방송은 '캠 자동 추적 OFF'로 수동 고정해 보세요.</p>
       <div class="shortcut-grid">
         <div class="shortcut-box"><span class="kbd">Alt+F</span><span data-ko="포커스 모드 켜기 / 끄기" data-en="Toggle Focus Mode">포커스 모드 켜기 / 끄기</span></div>
         <div class="shortcut-box"><span class="kbd">Tab</span><span data-ko="다른 인물 전환" data-en="Switch Person">다른 인물 전환</span></div>
         <div class="shortcut-box"><span class="kbd">F</span><span data-ko="전체화면 전환 (세로 모니터 추천)" data-en="Toggle Fullscreen">전체화면 전환 (세로 모니터 추천)</span></div>
         <div class="shortcut-box"><span class="kbd">M</span><span data-ko="음소거 / 해제 (네이티브 동기화)" data-en="Mute / Unmute Sync">음소거 / 해제 (네이티브 동기화)</span></div>
-        <div class="shortcut-box"><span class="kbd">Drag / Wheel</span><span data-ko="수동 구도 이동 및 줌 조절" data-en="Manual Pan &amp; Zoom">수동 구도 이동 및 줌 조절</span></div>
+        <div class="shortcut-box"><span class="kbd">Drag / Wheel</span><span data-ko="수동 구도·캠 위치 고정 및 줌 (최대 4.0×)" data-en="Manual Pan, Cam Lock &amp; Zoom (up to 4.0×)">수동 구도·캠 위치 고정 및 줌 (최대 4.0×)</span></div>
         <div class="shortcut-box"><span class="kbd">Esc / Space</span><span data-ko="Esc: 포커스 종료 · Space: VOD 재생/일시정지" data-en="Esc: Exit Focus · Space: VOD Play/Pause">Esc: 포커스 종료 · Space: VOD 재생/일시정지</span></div>
+      </div>
+    </section>
+
+    <section id="changelog">
+      <h2 class="section-title" data-ko="역대 패치 내역" data-en="Patch History">역대 패치 내역</h2>
+      <p class="section-sub" data-ko="초기 출시(v1.0.0)부터 최신 버전(v2.0.2)까지 FocusSplit AI의 모든 업데이트와 일자별 변경 기록입니다." data-en="Complete release timeline of FocusSplit AI from initial launch (v1.0.0) to the latest version (v2.0.2).">초기 출시(v1.0.0)부터 최신 버전(v2.0.2)까지 FocusSplit AI의 모든 업데이트와 일자별 변경 기록입니다.</p>
+      <div class="changelog-list">
+        <article class="changelog-card is-latest">
+          <div class="changelog-head">
+            <span class="version-pill" data-ko="배포 · 가이드" data-en="Release · Site">배포 · 가이드</span>
+            <span class="changelog-summary" data-ko="크로스 스토어 확장 배포 &amp; 공식 가이드 개편" data-en="Cross-Store Expansion &amp; Official Guide Refresh">크로스 스토어 확장 배포 &amp; 공식 가이드 개편</span>
+            <span class="release-date">2026-12-13</span>
+          </div>
+          <ul>
+            <li data-ko="POSIX 호환 ZIP 패키징 정비 및 네이버 웨일 스토어 · Microsoft Edge Add-ons v2.0.2 심사 제출 (Chrome 웹 스토어 게시 중)" data-en="Hardened POSIX ZIP packaging and submitted v2.0.2 to Naver Whale Store &amp; Microsoft Edge Add-ons (live on Chrome Web Store)">POSIX 호환 ZIP 패키징 정비 및 네이버 웨일 스토어 · Microsoft Edge Add-ons v2.0.2 심사 제출 (Chrome 웹 스토어 게시 중)</li>
+            <li data-ko="공식 가이드 v2.0.2 최신화, 역대 패치 내역 타임라인 추가 및 Google · 네이버 검색 색인 등록" data-en="Refreshed official guide for v2.0.2, added full patch history timeline, and indexed on Google &amp; Naver Search">공식 가이드 v2.0.2 최신화, 역대 패치 내역 타임라인 추가 및 Google · 네이버 검색 색인 등록</li>
+          </ul>
+        </article>
+
+        <article class="changelog-card is-latest">
+          <div class="changelog-head">
+            <span class="version-pill" data-ko="v2.0.2 · 최신" data-en="v2.0.2 · Latest">v2.0.2 · 최신</span>
+            <span class="changelog-summary" data-ko="수동 캠 고정 (아바타·캐릭터 방송 지원) &amp; 2분할 고정 개선" data-en="Manual Cam Lock for Avatar Streams &amp; Always-On 2-Split">수동 캠 고정 (아바타·캐릭터 방송 지원) &amp; 2분할 고정 개선</span>
+            <span class="release-date">2026-12-06</span>
+          </div>
+          <ul>
+            <li data-ko="2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: AI가 얼굴로 인식하기 어려웠던 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 드래그·클릭·최대 4.0× 줌으로 고정해 부드럽게 2분할 시청 가능" data-en="Added Manual Cam Lock (Cam Auto-Track ON/OFF) in 2-Split mode so plushie, animal, and non-human character avatar streams can be pinned cleanly with drag, click, and up to 4.0× zoom">2분할 모드 수동 캠 고정(캠 자동 추적 ON/OFF) 추가: AI가 얼굴로 인식하기 어려웠던 곰인형·동물·귀여운 캐릭터 아바타 방송도 원하는 캠 위치에 드래그·클릭·최대 4.0× 줌으로 고정해 부드럽게 2분할 시청 가능</li>
+            <li data-ko="2분할 모드 자동 해제 제거: 2분할 ON 시 항상 2분할 모드를 유지하고, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 직관적으로 개선" data-en="Removed automatic 2-Split fallback so 2-Split ON always stays in 2-Split and 2-Split OFF always stays in single-person Focus mode">2분할 모드 자동 해제 제거: 2분할 ON 시 항상 2분할 모드를 유지하고, 2분할 OFF 시 항상 1인 포커스 모드로 동작하도록 직관적으로 개선</li>
+          </ul>
+        </article>
+
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-prev">v2.0.1</span>
+            <span class="changelog-summary" data-ko="5대 플랫폼 호환성 · AI 트래커 안정성 및 60Hz 렌더링 최적화" data-en="5-Platform Stability, Tracker Isolation &amp; 60Hz Performance">5대 플랫폼 호환성 · AI 트래커 안정성 및 60Hz 렌더링 최적화</span>
+            <span class="release-date">2026-12-05</span>
+          </div>
+          <ul>
+            <li data-ko="유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 상단 HUD 방송인 이름 보호" data-en="Fixed YouTube Live rolling-number odometer viewer count overflow, added multi-locale parsing, and protected HUD streamer names">유튜브 라이브 실시간 시청자 수 오도미터 숫자 띠 깨짐 수정, 다국어 천 단위·축약형 파싱 및 상단 HUD 방송인 이름 보호</li>
+            <li data-ko="AI 트래커 전용 MessageChannel 통신 격리, 초기 연결 4초 응답 감시(자동 복구), 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어" data-en="Added dedicated MessageChannel tracker isolation, 4s startup handshake auto-recovery, 12-slot multi-speaker mouth pooling, and finite coordinate guards">AI 트래커 전용 MessageChannel 통신 격리, 초기 연결 4초 응답 감시(자동 복구), 12슬롯 다인 화자 입 움직임 감지 및 좌표 비정상 값 방어</li>
+            <li data-ko="2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정" data-en="Added 60Hz 2-Split render context cache, lighter chat overlay compositing, and corner-cam click anchor fixes">2분할 60Hz 렌더 컨텍스트 캐시, 반투명 채팅 오버레이 합성 경량화 및 코너 웹캠 클릭 앵커 보정</li>
+            <li data-ko="치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정" data-en="Optimized CHZZK chat container lookup cache and fixed popup/options startup &amp; slider storage race conditions">치지직 채팅 스크롤 DOM 탐색 캐시 및 팝업·상세 설정 동시 저장/초기화 경쟁 조건 수정</li>
+          </ul>
+        </article>
+
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-prev">v2.0.0</span>
+            <span class="changelog-summary" data-ko="FocusSplit AI 정식 출시 · 5대 플랫폼 확장 &amp; 10개 언어 현지화" data-en="FocusSplit AI Launch · 5 Platforms &amp; 10-Language Localization">FocusSplit AI 정식 출시 · 5대 플랫폼 확장 &amp; 10개 언어 현지화</span>
+            <span class="release-date">2026-12-03</span>
+          </div>
+          <ul>
+            <li data-ko="SOOP Focus Mode에서 FocusSplit AI로 정식 리브랜딩 및 숲(SOOP)·치지직(CHZZK)·유튜브(YouTube)·트위치(Twitch)·킥(Kick) 5대 플랫폼 지원 확대" data-en="Rebranded from SOOP Focus Mode to FocusSplit AI with full 5-platform support (SOOP, CHZZK, YouTube, Twitch, Kick)">SOOP Focus Mode에서 FocusSplit AI로 정식 리브랜딩 및 숲(SOOP)·치지직(CHZZK)·유튜브(YouTube)·트위치(Twitch)·킥(Kick) 5대 플랫폼 지원 확대</li>
+            <li data-ko="한국어·영어·일본어·중국어(간체·번체)·스페인어·포르투갈어·베트남어·태국어·인도네시아어 10개 언어 자동 현지화" data-en="Added 10-language localization (English, Korean, Japanese, Chinese Simplified/Traditional, Spanish, Portuguese, Vietnamese, Thai, Indonesian)">한국어·영어·일본어·중국어(간체·번체)·스페인어·포르투갈어·베트남어·태국어·인도네시아어 10개 언어 자동 현지화</li>
+            <li data-ko="2분할 경계선 실시간 드래그(35~70%), 채널별 구도 자동 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 스튜디오 분리" data-en="Added live draggable 2-Split divider (35–70%), per-channel framing memory, auto Chrome Light/Dark theme, and Streamlined Popup + Studio Options">2분할 경계선 실시간 드래그(35~70%), 채널별 구도 자동 기억, Chrome 라이트/다크 자동 테마 및 간소화 팝업·상세 설정 스튜디오 분리</li>
+          </ul>
+        </article>
+
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-legacy">v1.0.1</span>
+            <span class="changelog-summary" data-ko="게임 + 캠 2분할 모드 최초 도입" data-en="Introduced Game + Cam 2-Split Mode">게임 + 캠 2분할 모드 최초 도입</span>
+            <span class="release-date">2026-12-02</span>
+          </div>
+          <ul>
+            <li data-ko="상단 게임 화면 + 하단 스트리머 코너 캠을 동시에 감상하는 2분할 모드 기능 최초 추가 (SOOP Focus Mode)" data-en="Introduced the first Game + Corner Cam 2-Split mode for portrait monitors in SOOP Focus Mode">상단 게임 화면 + 하단 스트리머 코너 캠을 동시에 감상하는 2분할 모드 기능 최초 추가 (SOOP Focus Mode)</li>
+            <li data-ko="인물 프레이밍 스무딩 및 초기 추적 안정성 개선" data-en="Refined subject framing smoothing and initial tracking stability">인물 프레이밍 스무딩 및 초기 추적 안정성 개선</li>
+          </ul>
+        </article>
+
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="version-pill is-legacy">v1.0.0</span>
+            <span class="changelog-summary" data-ko="SOOP Focus Mode 최초 출시" data-en="Initial Release of SOOP Focus Mode">SOOP Focus Mode 최초 출시</span>
+            <span class="release-date">2026-12-02</span>
+          </div>
+          <ul>
+            <li data-ko="100% 로컬 ONNX(WebGPU/WASM) AI 기반 9:16 세로 인물 자동 포커스 모드 최초 출시" data-en="Initial launch of 100% local ONNX (WebGPU/WASM) 9:16 vertical AI subject-tracking focus mode">100% 로컬 ONNX(WebGPU/WASM) AI 기반 9:16 세로 인물 자동 포커스 모드 최초 출시</li>
+            <li data-ko="반투명 채팅 오버레이, VOD 재생 컨트롤, 단축키(Alt+F · Tab · F · M) 및 플레이어 볼륨/음소거 동기화 탑재" data-en="Shipped with transparent chat overlay, VOD controls, keyboard shortcuts (Alt+F, Tab, F, M), and native volume/mute sync">반투명 채팅 오버레이, VOD 재생 컨트롤, 단축키(Alt+F · Tab · F · M) 및 플레이어 볼륨/음소거 동기화 탑재</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -200,6 +251,7 @@
     <footer>
       <span>© 2026 FocusSplit AI · 100% Local WebGPU/WASM Inference</span>
       <div>
+        <a href="mailto:aniyo02020202@gmail.com">aniyo02020202@gmail.com</a> ·
         <a href="https://ko-fi.com/aniyo02" target="_blank" rel="noopener noreferrer">Ko-fi</a> ·
         <a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy Policy">개인정보 처리방침</a>
       </div>
